@@ -1,0 +1,7 @@
+pandas 
+joblib
+scikit-learn=1.7.2
+
+fastapi
+pydantic
+uvicorn

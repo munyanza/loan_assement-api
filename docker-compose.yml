@@ -1,0 +1,7 @@
+services:
+  api: 
+    build: .
+    image: loan-assessment-api
+    ports:
+      - "8000:8000"
+    restart: always

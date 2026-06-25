@@ -1,0 +1,22 @@
+file_path: "/home/munyanza/Documents/LOAN_ASSESSMENT/data/loan_data.csv"
+target: "loan_status"
+
+columns:
+  numerical_cols: 
+    - person_age
+    - person_income
+    - loan_amnt
+    - loan_percent_income
+    - credit_score
+
+  categorical_cols:
+    - person_gender
+    - loan_intent
+
+model_save_path: "model.joblib"
+
+n_estimators: 100
+n_jobs: -1
+
+random_state: 42 
+test_size: 0.2
